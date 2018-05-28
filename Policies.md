@@ -1,5 +1,8 @@
 # Rand project policies
 
+## Open participation
+
+This project is open to contributions from anyone, with the main criteria of review being correctness, utility, project scope, and good documentation. Since we must sometimes reject new features in order to limit the project's scope, you may wish to ask first before writing a new feature.
 
 ## New PRNGs
 
