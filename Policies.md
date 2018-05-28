@@ -4,6 +4,22 @@
 
 This project is open to contributions from anyone, with the main criteria of review being correctness, utility, project scope, and good documentation. Since we must sometimes reject new features in order to limit the project's scope, you may wish to ask first before writing a new feature.
 
+## Breaking changes
+
+What *is* considered a breaking change?
+
+1. Almost any adjustment to the existing API; exceptions are adding items and extending some enums.
+2. Changing the output of a function, when fed the same input (assuming the API does not change). This is dubbed **value stability**, and is dependent on the function.
+
+This is still under planning; see https://github.com/rust-lang-nursery/rand/issues/408. In general, before the 1.0 release:
+
+- most API changes are considered breaking and require a minor version bump
+- value stability is expected for `RngCore` and `SeedableRng` functions and changes require a minor version bump
+- distribution code and `Rng` functions are still in flux and changes do not require minor version bump (though probably will later)
+- a few things like `StdRng` are marked as explicitly not requiring value stability
+
+After the 1.0 release, in theory, everything deterministic (i.e. internal) should be value stable with a few explicit exceptions.
+
 ## New PRNGs
 
 We do not accept proposals to add new PRNGs to the project based on very new
