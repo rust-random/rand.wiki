@@ -19,3 +19,7 @@ Rationale, as [posted by](https://github.com/rust-lang-nursery/rand/issues/464#i
 > It will take longer before others, equally or more knowledgeable than the author, can have a good look at it. *Many* PRNGs, both normal but especially CSPRNGs, don't make it through the 'second round'.
 >
 > That is why, as a policy, I would propose to not accept any PRNGs in Rand that haven't yet build up some kind of good track record.
+
+## Scope of distribution code
+
+This is as yet undecided; see https://github.com/rust-lang-nursery/rand/issues/290. In the mean time we have been accepting several additional distributions.
