@@ -36,6 +36,12 @@ Rationale, as [posted by](https://github.com/rust-lang-nursery/rand/issues/464#i
 >
 > That is why, as a policy, I would propose to not accept any PRNGs in Rand that haven't yet build up some kind of good track record.
 
+## Use of `unsafe`
+
+Using `unsafe` is sometimes required, sometimes not. Within Rand most existing uses are for performance reasons.
+
+Policy: `unsafe` code must be clear and easy to review. This includes all input parameters (often the safety of `unsafe` code depends on values calculated outside the `unsafe` block). If at all possible, code critical to the safety of an `unsafe` block should be confined to a single function; if this is not possible then the function must be marked `unsafe`.
+
 ## Scope of distribution code
 
 This is as yet undecided; see https://github.com/rust-lang-nursery/rand/issues/290. In the mean time we have been accepting several additional distributions.
